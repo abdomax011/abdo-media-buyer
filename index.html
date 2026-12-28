@@ -11,11 +11,9 @@
 <body>
 
 <!--
-  أماكن البيانات الناقصة (كلها معلّمة بصريًا داخل الصفحة بحدود متقطعة):
-  1) الصورة الشخصية  -> .photo-frame في قسم الهيرو
-  2) البريد الإلكتروني -> mailto في الهيرو وقسم التواصل + سطر البريد
-  3) المدينة          -> سطر المدينة في قائمة التواصل + بطاقة «باختصار»
-  4) سنة الحقوق       -> تُملأ تلقائيًا بسكربت صغير في آخر الصفحة
+  الحالة: المدينة (القاهرة) مملوءة، والبريد مش منشور لحد ما يبعت عنوان.
+  الباقي: الصورة الشخصية -> استبدل .photo-mono داخل .photo-frame بصورة حقيقية.
+  سنة الحقوق -> تُملأ تلقائيًا بسكربت صغير في آخر الصفحة.
 -->
 
 <header class="topbar">
@@ -43,16 +41,16 @@
           <a class="btn btn-ghost" href="#services">شوف الخدمات</a>
         </div>
         <p class="hero-meta">
-          <span class="placeholder ph-dark">مدينتك</span>
+          <span>القاهرة</span>
           <span class="sep">·</span>
-          <a href="mailto:name@example.com" class="placeholder ph-dark" dir="ltr">name@example.com</a>
+          <span>إعلانات مدفوعة</span>
         </p>
       </div>
       <div class="hero-photo">
-        <div class="photo-frame placeholder ph-dark">
-          <span class="ph-icon" aria-hidden="true">◍</span>
-          <span class="ph-title">صورتك هنا</span>
-          <span class="ph-sub">صورة رأس وكتفين، خلفية بسيطة</span>
+        <div class="photo-frame photo-mono">
+          <span class="mono-letter" aria-hidden="true">ع</span>
+          <span class="mono-name">عبدالله</span>
+          <span class="mono-role">ميديا باير</span>
         </div>
       </div>
     </div>
@@ -159,7 +157,7 @@
         <dl>
           <div><dt>الدور</dt><dd>ميديا باير</dd></div>
           <div><dt>المنصات</dt><dd>Meta · Google · TikTok</dd></div>
-          <div><dt>المدينة</dt><dd><span class="placeholder">مدينتك</span></dd></div>
+          <div><dt>المدينة</dt><dd>القاهرة</dd></div>
         </dl>
       </aside>
     </div>
@@ -170,17 +168,15 @@
       <div>
         <p class="eyebrow">تواصل</p>
         <h2>عندك حملة محتاجة تتحرّك؟</h2>
-        <p class="contact-lede">ابعتلي على واتساب أو إيميل، واحكيللي عن مشروعك والهدف. أرد عليك وأقولك رأيي بصراحة.</p>
+        <p class="contact-lede">ابعتلي على واتساب، واحكيللي عن مشروعك والهدف. أرد عليك وأقولك رأيي بصراحة.</p>
       </div>
       <div class="contact-side">
         <div class="cta-row">
           <a class="btn" href="https://wa.me/201131387583">واتساب</a>
-          <a class="btn btn-ghost" href="mailto:name@example.com">إيميل</a>
         </div>
         <ul class="contact-list">
           <li><span class="cl-key">واتساب / هاتف</span><a class="cl-val" href="tel:+201131387583" dir="ltr">0113 138 7583</a></li>
-          <li><span class="cl-key">البريد</span><span class="placeholder ph-dark" dir="ltr">name@example.com</span></li>
-          <li><span class="cl-key">المدينة</span><span class="placeholder ph-dark">مدينتك</span></li>
+          <li><span class="cl-key">المدينة</span><span class="cl-plain">القاهرة</span></li>
         </ul>
       </div>
     </div>
